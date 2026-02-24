@@ -1,0 +1,16 @@
+appId: com.google.android.youtube
+---
+- launchApp
+- assertVisible:
+    id: "com.google.android.youtube:id/youtube_logo"
+- assertVisible:
+    id: "com.google.android.youtube:id/title"
+    text: "Update your app"
+- assertVisible:
+    id: "com.google.android.youtube:id/upgrade_details"
+- assertVisible:
+    id: "com.google.android.youtube:id/install_button"
+    text: "UPDATE"
+- tapOn:
+    id: "com.google.android.youtube:id/install_button"
+- waitForAnimationToEnd

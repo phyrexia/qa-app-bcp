@@ -1,0 +1,26 @@
+appId: com.google.android.youtube
+---
+- launchApp
+- assertVisible:
+    id: "com.google.android.youtube:id/youtube_logo"
+- tapOn:
+    point: "540,400"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "com.google.android.youtube:id/title"
+- scroll:
+    direction: UP
+- waitForAnimationToEnd
+- scroll:
+    direction: DOWN
+- waitForAnimationToEnd
+- assertVisible:
+    id: "com.google.android.youtube:id/upgrade_details"
+- tapOn:
+    text: "An update is available with new features"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "com.google.android.youtube:id/install_button"
+- tapOn:
+    point: "540,2150"
+- waitForAnimationToEnd

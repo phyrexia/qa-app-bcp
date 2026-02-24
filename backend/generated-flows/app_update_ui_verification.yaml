@@ -1,0 +1,21 @@
+appId: com.google.android.youtube
+---
+- launchApp
+- assertVisible:
+    id: "com.google.android.youtube:id/youtube_logo"
+- assertVisible:
+    id: "com.google.android.youtube:id/title"
+- assertVisible:
+    text: "Update your app"
+- assertVisible:
+    id: "com.google.android.youtube:id/upgrade_details"
+- assertVisible:
+    text: "An update is available with new features"
+- assertVisible:
+    id: "com.google.android.youtube:id/install_button"
+- assertVisible:
+    text: "UPDATE"
+- assertVisible:
+    id: "android:id/statusBarBackground"
+- assertVisible:
+    id: "android:id/navigationBarBackground"

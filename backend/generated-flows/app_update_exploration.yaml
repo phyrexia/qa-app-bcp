@@ -1,0 +1,21 @@
+appId: com.google.android.youtube
+---
+- launchApp
+- assertVisible:
+    id: "com.google.android.youtube:id/youtube_logo"
+- tapOn:
+    id: "com.google.android.youtube:id/youtube_logo"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "com.google.android.youtube:id/title"
+- tapOn:
+    id: "com.google.android.youtube:id/upgrade_details"
+- waitForAnimationToEnd
+- scroll
+- assertVisible:
+    id: "com.google.android.youtube:id/install_button"
+- longPressOn:
+    id: "com.google.android.youtube:id/install_button"
+- waitForAnimationToEnd
+- back
+- waitForAnimationToEnd
