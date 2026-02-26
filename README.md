@@ -25,7 +25,7 @@ QA-APPs/
 | Node.js | ≥ 18 |
 | Android Emulator | running |
 | Maestro CLI | installed in PATH |
-| OpenAI-compatible API key | set in `backend/.env` |
+| OpenAI/Claude-compatible API key | set in `backend/.env` |
 
 ## Quick Start
 
