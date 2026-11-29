@@ -1,0 +1,1 @@
+{"name": "pp-http", "scripts": {"build": "mkdir -p dist && cp src/main.js dist/main.js"}, "version": "1.0.0"}
